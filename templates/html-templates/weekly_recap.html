@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+      body {
+        font-family: Verdana, Geneva, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background-color: #1B2951;
+        color: #FFFFFF;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      .slide-content {
+        flex: 1;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      .slide-title {
+        color: #D4AF37;
+        font-size: 36px;
+        font-weight: bold;
+        margin-bottom: 20px;
+        text-align: center;
+      }
+      
+      .updates-container {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        flex: 1;
+      }
+      
+      .update-section {
+        flex: 1 1 calc(50% - 15px);
+        min-width: 300px;
+        background-color: white;
+        color: #1B2951;
+        border: 2px solid #D4AF37;
+        border-radius: 5px;
+        padding: 15px;
+      }
+      
+      .section-title {
+        font-size: 20px;
+        font-weight: bold;
+        margin-bottom: 10px;
+        color: #1B2951;
+        border-bottom: 1px solid #D4AF37;
+        padding-bottom: 5px;
+      }
+      
+      .section-content {
+        font-size: 16px;
+        line-height: 1.4;
+      }
+      
+      .slide-footer {
+        background-color: #F5E6B8;
+        padding: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      
+      .logo {
+        color: #1B2951;
+        font-size: 24px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="slide-content">
+        <div class="slide-title">WEEKLY RECAP</div>
+        <div class="updates-container">
+          <div class="update-section">
+            <div class="section-title">VISA BULLETIN UPDATE</div>
+            <div class="section-content">{{VISA_BULLETIN_CONTENT}}</div>
+          </div>
+          <div class="update-section">
+            <div class="section-title">USCIS NEWS</div>
+            <div class="section-content">{{USCIS_NEWS_CONTENT}}</div>
+          </div>
+          <div class="update-section">
+            <div class="section-title">COURT DECISIONS</div>
+            <div class="section-content">{{COURT_DECISIONS_CONTENT}}</div>
+          </div>
+          <div class="update-section">
+            <div class="section-title">COMMUNITY NEWS</div>
+            <div class="section-content">{{COMMUNITY_NEWS_CONTENT}}</div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <div class="logo">KONURI LAW</div>
+      </div>
+    </div>
+  </body>
+</html>
+

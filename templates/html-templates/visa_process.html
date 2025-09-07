@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+      body {
+        font-family: Verdana, Geneva, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background-color: #1B2951;
+        color: #FFFFFF;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      .slide-content {
+        flex: 1;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      .slide-title {
+        color: #D4AF37;
+        font-size: 36px;
+        font-weight: bold;
+        margin-bottom: 20px;
+        text-align: center;
+      }
+      
+      .process-steps {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        flex: 1;
+      }
+      
+      .process-step {
+        display: flex;
+        background-color: #FFFFFF;
+        border: 2px solid #D4AF37;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+      
+      .step-number {
+        background-color: #D4AF37;
+        color: #1B2951;
+        font-size: 24px;
+        font-weight: bold;
+        min-width: 60px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      
+      .step-content {
+        padding: 15px;
+        color: #1B2951;
+        flex: 1;
+      }
+      
+      .step-title {
+        font-weight: bold;
+        font-size: 20px;
+        margin-bottom: 5px;
+      }
+      
+      .step-description {
+        font-size: 18px;
+      }
+      
+      .slide-footer {
+        background-color: #F5E6B8;
+        padding: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      
+      .logo {
+        color: #1B2951;
+        font-size: 24px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="slide-content">
+        <div class="slide-title">VISA PROCESS UPDATE</div>
+        <div class="process-steps">
+          <div class="process-step">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <div class="step-title">{{STEP_1_TITLE}}</div>
+              <div class="step-description">{{STEP_1_DESCRIPTION}}</div>
+            </div>
+          </div>
+          
+          <div class="process-step">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <div class="step-title">{{STEP_2_TITLE}}</div>
+              <div class="step-description">{{STEP_2_DESCRIPTION}}</div>
+            </div>
+          </div>
+          
+          <div class="process-step">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <div class="step-title">{{STEP_3_TITLE}}</div>
+              <div class="step-description">{{STEP_3_DESCRIPTION}}</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <div class="logo">KONURI LAW</div>
+      </div>
+    </div>
+  </body>
+</html>
+

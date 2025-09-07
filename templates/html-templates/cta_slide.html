@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+      body {
+        font-family: Verdana, Geneva, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background-color: #1B2951;
+        color: #FFFFFF;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      .slide-content {
+        flex: 1;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+      
+      .slide-title {
+        color: #D4AF37;
+        font-size: 36px;
+        font-weight: bold;
+        margin-bottom: 40px;
+      }
+      
+      .cta-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        margin-bottom: 40px;
+      }
+      
+      .cta-text {
+        font-size: 24px;
+        line-height: 1.5;
+        margin-bottom: 30px;
+      }
+      
+      .contact-info {
+        font-size: 28px;
+        color: #D4AF37;
+        font-weight: bold;
+      }
+      
+      .slide-footer {
+        background-color: #F5E6B8;
+        padding: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      
+      .logo {
+        color: #1B2951;
+        font-size: 32px;
+        font-weight: bold;
+      }
+      
+      .icon {
+        margin-right: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="slide-content">
+        <div class="slide-title">CONTACT US</div>
+        <div class="cta-container">
+          <div class="cta-text">{{CTA_TEXT}}</div>
+          <div class="contact-info">
+            <div class="mb-3"><i class="fas fa-globe icon"></i> www.konurilaw.com</div>
+            <div><i class="fas fa-envelope icon"></i> contact@konurilaw.com</div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <div class="logo">KONURI LAW</div>
+      </div>
+    </div>
+  </body>
+</html>
+

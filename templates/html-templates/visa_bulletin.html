@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <style>
+      body {
+        font-family: Verdana, Geneva, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      
+      .slide-container {
+        width: 1280px;
+        min-height: 720px;
+        background-color: #1B2951;
+        color: #FFFFFF;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      .slide-content {
+        flex: 1;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+      }
+      
+      .slide-title {
+        color: #D4AF37;
+        font-size: 36px;
+        font-weight: bold;
+        margin-bottom: 20px;
+        text-align: center;
+      }
+      
+      .bulletin-container {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        flex: 1;
+      }
+      
+      .visa-category {
+        background-color: #FFFFFF;
+        border: 2px solid #D4AF37;
+        border-radius: 4px;
+        overflow: hidden;
+      }
+      
+      .category-header {
+        background-color: #D4AF37;
+        color: #1B2951;
+        padding: 8px 15px;
+        font-weight: bold;
+        font-size: 18px;
+        text-align: center;
+      }
+      
+      .category-content {
+        padding: 10px 15px;
+        color: #1B2951;
+      }
+      
+      .visa-table {
+        width: 100%;
+        border-collapse: collapse;
+      }
+      
+      .visa-table th, .visa-table td {
+        padding: 8px;
+        text-align: left;
+        border-bottom: 1px solid #ddd;
+      }
+      
+      .visa-table th {
+        font-weight: bold;
+        color: #1B2951;
+      }
+      
+      .prediction {
+        background-color: #FFFFFF;
+        color: #1B2951;
+        padding: 10px 15px;
+        border: 2px solid #D4AF37;
+        border-radius: 4px;
+        font-weight: bold;
+        text-align: center;
+      }
+      
+      .slide-footer {
+        background-color: #F5E6B8;
+        padding: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      
+      .logo {
+        color: #1B2951;
+        font-size: 24px;
+        font-weight: bold;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="slide-content">
+        <div class="slide-title">VISA BULLETIN UPDATE</div>
+        <div class="bulletin-container">
+          <div class="visa-category">
+            <div class="category-header">FAMILY-SPONSORED</div>
+            <div class="category-content">
+              <table class="visa-table">
+                <tr>
+                  <th>Category</th>
+                  <th>Priority Date</th>
+                </tr>
+                <tr>
+                  <td>{{FAMILY_CATEGORY_1}}</td>
+                  <td>{{FAMILY_DATE_1}}</td>
+                </tr>
+                <tr>
+                  <td>{{FAMILY_CATEGORY_2}}</td>
+                  <td>{{FAMILY_DATE_2}}</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+          
+          <div class="visa-category">
+            <div class="category-header">EMPLOYMENT-BASED</div>
+            <div class="category-content">
+              <table class="visa-table">
+                <tr>
+                  <th>Category</th>
+                  <th>Priority Date</th>
+                </tr>
+                <tr>
+                  <td>{{EMPLOYMENT_CATEGORY_1}}</td>
+                  <td>{{EMPLOYMENT_DATE_1}}</td>
+                </tr>
+                <tr>
+                  <td>{{EMPLOYMENT_CATEGORY_2}}</td>
+                  <td>{{EMPLOYMENT_DATE_2}}</td>
+                </tr>
+              </table>
+            </div>
+          </div>
+          
+          <div class="prediction">
+            <div>NEXT MONTH'S PREDICTION: {{PREDICTION_TEXT}}</div>
+          </div>
+        </div>
+      </div>
+      <div class="slide-footer">
+        <div class="logo">KONURI LAW</div>
+      </div>
+    </div>
+  </body>
+</html>
+
